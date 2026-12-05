@@ -1,0 +1,20 @@
+{
+  "name": "animation-references",
+  "displayName": "Animation References",
+  "version": "1.0.0",
+  "description": "Chooses and compares animation looks from real, sourced references the user can view",
+  "author": {
+    "name": "Agung Smaraputra",
+    "url": "https://github.com/Smaraputra"
+  },
+  "homepage": "https://github.com/Smaraputra/animation-references",
+  "repository": "https://github.com/Smaraputra/animation-references",
+  "license": "MIT",
+  "keywords": [
+    "animation",
+    "references",
+    "style",
+    "motion",
+    "licensing"
+  ]
+}
