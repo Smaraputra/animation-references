@@ -1,7 +1,7 @@
 {
   "name": "animation-references",
   "displayName": "Animation References",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Chooses and compares animation looks from real, sourced references the user can view",
   "author": {
     "name": "Agung Smaraputra",
